@@ -1,7 +1,4 @@
-- 👋 Hi, I’m @92Angeli
-- 👀 I’m interested in Powershell, Javascript, Python
-- 🌱 I’m currently learning Javascript
-- 📫 How to reach me: https://www.linkedin.com/in/angeli-oliveira-48a2a570
+Support & Infra Engineer (15+ yrs) transitioning to Platform/SRE. Automating homelabs & cloud workflows with Linux, Docker, Proxmox, Terraform, Ansible & Python.
 
 <!---
 92Angeli/92Angeli is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
